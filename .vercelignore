@@ -1,0 +1,6 @@
+# Secrets are set in the Vercel project settings, never uploaded
+.env
+.env.*
+!.env.example
+node_modules
+.git
